@@ -1,0 +1,69 @@
+/* =============================================
+   ALUGAR.CSS — Página de imóveis para alugar
+   ============================================= */
+
+/* === Hero === */
+.alugar-hero {
+  background: var(--color-dark-brown);
+  padding: 200px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.alugar-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 16px;
+}
+
+.alugar-hero-subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.6);
+  max-width: 520px;
+  animation: fadeUp 0.8s var(--ease-out-expo) 0.4s both;
+}
+
+/* === Content === */
+.alugar-content {
+  padding: 60px 0 120px;
+  background: var(--color-cream);
+}
+
+/* === Locação badge color variant === */
+.property-card-badge--locacao {
+  background: rgba(0, 90, 40, 0.65);
+  color: #b8f0cc;
+}
+
+/* Responsive */
+@media (max-width: 809px) {
+  .alugar-hero {
+    padding: 160px 0 60px;
+  }
+}
+
+/* === Admin Block === */
+.admin-block {
+  margin-top: 80px;
+  padding: 56px 48px;
+  background: var(--color-dark-brown);
+  border-radius: 20px;
+  color: var(--color-white);
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (max-width: 809px) {
+  .admin-block {
+    padding: 40px 24px;
+  }
+  .admin-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+

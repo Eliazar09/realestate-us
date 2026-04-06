@@ -1,0 +1,367 @@
+/* =============================================
+   CONTATO.CSS
+   ============================================= */
+
+/* === Hero === */
+.contato-hero {
+  background: var(--color-dark-brown);
+  padding: 200px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contato-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.contato-hero-subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.6);
+  max-width: 480px;
+  line-height: 1.7;
+  animation: fadeUp 0.8s var(--ease-out-expo) 0.4s both;
+}
+
+/* === Body === */
+.contato-body {
+  padding: 100px 0 140px;
+  background: var(--color-cream);
+}
+
+.contato-layout {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 80px;
+  align-items: start;
+}
+
+/* === Info Column === */
+.contato-info {
+  position: sticky;
+  top: 110px;
+}
+
+.contato-info-heading {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-dark-brown);
+  margin-bottom: 12px;
+}
+
+.contato-info-sub {
+  font-size: 15px;
+  color: var(--color-muted);
+  margin-bottom: 40px;
+  line-height: 1.7;
+}
+
+.contato-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.contato-detail-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.contato-detail-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--color-gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-gold);
+}
+
+.contato-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contato-detail-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.contato-detail-value {
+  font-size: 15px;
+  color: var(--color-dark-brown);
+  font-weight: 500;
+  font-style: normal;
+  transition: color var(--duration-fast);
+}
+
+a.contato-detail-value:hover {
+  color: var(--color-gold);
+}
+
+.contato-creci {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: 32px;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: var(--color-white);
+  border-color: #25D366;
+  font-size: 15px;
+  padding: 14px 28px;
+  width: 100%;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.btn-whatsapp:hover {
+  background: #1da851;
+  border-color: #1da851;
+  transform: translateY(-1px);
+}
+
+/* === Form Column === */
+.contato-form-wrap {
+  background: var(--color-white);
+  border-radius: 20px;
+  padding: 48px;
+  box-shadow: 0 4px 40px rgba(0,0,0,0.05);
+}
+
+.contato-form-heading {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-dark-brown);
+  margin-bottom: 8px;
+}
+
+.contato-form-sub {
+  font-size: 14px;
+  color: var(--color-muted);
+  margin-bottom: 32px;
+}
+
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.form-input,
+.form-textarea {
+  padding: 14px 18px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 12px;
+  font-size: 15px;
+  font-family: var(--font-body);
+  color: var(--color-dark-brown);
+  background: var(--color-cream);
+  transition: border-color var(--duration-fast), background var(--duration-fast);
+  resize: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(115, 105, 89, 0.5);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  background: var(--color-white);
+}
+
+.form-input.error,
+.form-textarea.error {
+  border-color: #e53e3e;
+}
+
+.form-textarea {
+  min-height: 140px;
+}
+
+.form-interest-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 4px;
+}
+
+.form-radio-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.form-radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.form-radio-option input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-border);
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: all var(--duration-fast);
+  position: relative;
+  cursor: pointer;
+}
+
+.form-radio-option input[type="radio"]:checked {
+  border-color: var(--color-gold);
+  background: var(--color-gold);
+}
+
+.form-radio-option input[type="radio"]:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+}
+
+.form-radio-text {
+  font-size: 14px;
+  color: var(--color-dark-brown);
+}
+
+.form-error-text {
+  font-size: 12px;
+  color: #e53e3e;
+  margin-top: 4px;
+}
+
+.form-submit-btn {
+  align-self: flex-start;
+  padding: 14px 32px;
+  font-size: 15px;
+}
+
+/* === Success === */
+.form-success {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 48px 24px;
+  animation: scaleIn 0.5s var(--ease-out-expo) both;
+}
+
+.form-success.visible {
+  display: flex;
+}
+
+.form-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #dcfce7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16a34a;
+}
+
+.form-success-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-dark-brown);
+}
+
+.form-success-desc {
+  font-size: 15px;
+  color: var(--color-muted);
+  max-width: 380px;
+}
+
+/* === Responsive === */
+@media (max-width: 809px) {
+  .contato-hero {
+    padding: 160px 0 60px;
+  }
+
+  .contato-body {
+    padding: 60px 0 100px;
+  }
+
+  .contato-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .contato-info {
+    position: static;
+  }
+
+  .contato-form-wrap {
+    padding: 28px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1199px) {
+  .contato-layout {
+    gap: 48px;
+    grid-template-columns: 45% 55%;
+  }
+}

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Rentals — Urban Nest Real Estate | Lease a Pad</title>
+  <meta name="description"
+    content="Find the best rentals in the city. Modern apartments, stylish houses, and prime commercial spaces. Secure and fast leasing. Urban Nest Real Estate." />
+  <meta property="og:title" content="Premium Rentals — Urban Nest Real Estate" />
+  <meta property="og:description" content="Modern apartments and commercial spaces for rent. Secure your next spot now." />
+  <meta property="og:image" content="images/rentals-hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2300E5FF%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/><polyline points=%229 22 9 12 15 12 15 22%22/></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Manrope:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/comprar.css" />
+  <link rel="stylesheet" href="css/alugar.css" />
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.min.js" defer></script>
+
+  <style>
+    body {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    body.page-enter {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body data-page="alugar">
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <i data-lucide="home"></i>
+      </div>
+      <span class="logo-text">Urban<span>Nest</span></span>
+    </a>
+    <nav class="nav-pill" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">The Squad</a>
+      <a href="comprar.html" class="nav-link">Buy a Crib</a>
+      <a href="alugar.html" class="nav-link active" aria-current="page">Rentals</a>
+      <a href="servicos.html" class="nav-link">What We Do</a>
+    </nav>
+    <a href="contato.html" class="nav-cta btn btn-primary">Hit Us Up</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-menu" aria-label="Navigation menu">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="about.html" class="mobile-nav-link">The Squad</a>
+    <a href="comprar.html" class="mobile-nav-link">Buy a Crib</a>
+    <a href="alugar.html" class="mobile-nav-link">Rentals</a>
+    <a href="servicos.html" class="mobile-nav-link">What We Do</a>
+    <a href="contato.html" class="mobile-nav-link">Hit Us Up</a>
+    <div class="mobile-nav-footer">Urban Nest Real Estate · Licensed & Certified</div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="alugar-hero" aria-labelledby="alugar-title">
+      <div class="container">
+        <p class="label"
+          style="color:rgba(255,255,255,0.45);margin-bottom:20px;animation:fadeUp 0.5s var(--ease-out-expo) both;">
+          Lease a Pad</p>
+        <h1 id="alugar-title"><span class="word-reveal">Premium Rentals</span></h1>
+        <p class="alugar-hero-subtitle">Fast, secure, and pro-level leasing in the best hoods. Move in with confidence.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar" role="search" aria-label="Rental filters">
+      <div class="filter-bar-inner">
+        <div class="filter-row">
+          <div class="filter-search-wrap">
+            <i data-lucide="search" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <input type="search" id="alugar-search" placeholder="Search by hood or type..."
+              aria-label="Search rental properties" />
+          </div>
+
+          <select id="filter-type" aria-label="Filter by type" class="filter-select">
+            <option value="">All Types</option>
+            <option value="apartamento">Apartment</option>
+            <option value="casa">House</option>
+            <option value="comercial">Office / Commercial</option>
+          </select>
+
+          <select id="filter-price" aria-label="Filter by monthly budget" class="filter-select">
+            <option value="">Any Budget</option>
+            <option value="0-800">Under $800/mo</option>
+            <option value="800-1500">$800 – $1,500/mo</option>
+            <option value="1500+">Premium ($1,500/mo+)</option>
+          </select>
+
+          <button class="filter-clear-btn" aria-label="Clear filters">Clear all</button>
+        </div>
+
+        <div class="filter-chips" role="group" aria-label="Filter by type">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="apartamento">Apartments</button>
+          <button class="filter-chip" data-filter="casa">Houses</button>
+          <button class="filter-chip" data-filter="comercial">Commercial Space</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RENTALS GRID -->
+    <section class="alugar-content" aria-labelledby="alugar-lista">
+      <div class="container">
+        <div class="listings-results-info">
+          <h2 id="alugar-lista" class="sr-only">List of available rentals</h2>
+          <p class="listings-results-count"><strong>4</strong> spots available</p>
+        </div>
+
+        <div class="comprar-grid" id="alugar-grid">
+<!-- LOCAÇÃO 1 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-1" data-type="comercial" data-price="2500"
+            data-name="the aparecida loft" data-bairro="aparecida">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/aluguel-aparecida.jpg" role="img"
+                aria-label="Rental spot in Aparecida">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge property-card-badge--locacao">Rent</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">The Aparecida Loft</h3>
+                <span class="property-card-price property-card-price--locacao">$2,500/mo</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Commercial / Residential</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Aparecida Hood
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="map-pin" aria-hidden="true"></i> Prime Location</span>
+                <span class="property-spec"><i data-lucide="door-open" aria-hidden="true"></i> Private Entry</span>
+                <span class="property-spec"><i data-lucide="car" aria-hidden="true"></i> Parking Included</span>
+              </div>
+              <a href="imoveis/aluguel/aparecida-comercial.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+<!-- LOCAÇÃO 4 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-2" data-type="comercial" data-price="4000"
+            data-name="premium office space" data-bairro="downtown">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/sala-comercial.jpg" role="img"
+                aria-label="Premium Office Space">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge property-card-badge--locacao">Rent</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">Premium Office Space</h3>
+                <span class="property-card-price property-card-price--locacao">$4,000/mo</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Commercial</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Downtown Core
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="check-circle" aria-hidden="true"></i> High-end Finish</span>
+                <span class="property-spec"><i data-lucide="car" aria-hidden="true"></i> Valet Available</span>
+              </div>
+              <a href="imoveis/aluguel/sala-comercial.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+<!-- LOCAÇÃO 2 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-2" data-type="apartamento" data-price="2600"
+            data-name="vincent park apartment" data-bairro="vincent park">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/aluguel-apto-sao-vicente.jpg" role="img"
+                aria-label="Apartment in Vincent Park">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge property-card-badge--locacao">Rent</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">Vincent Park Modern Apt</h3>
+                <span class="property-card-price property-card-price--locacao">$2,600/mo</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Apartment</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Vincent Park Hood
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="bed" aria-hidden="true"></i> 1 Suite + 1 BR</span>
+                <span class="property-spec"><i data-lucide="shield" aria-hidden="true"></i> Gated Security</span>
+                <span class="property-spec"><i data-lucide="car" aria-hidden="true"></i> Indoor Garage</span>
+              </div>
+              <a href="imoveis/aluguel/sao-vicente-apto.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+<!-- LOCAÇÃO 3 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-4" data-type="predio" data-price="12000"
+            data-name="central hub building" data-bairro="central">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/predio-centro.jpg" role="img"
+                aria-label="Building in Central Hub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge property-card-badge--locacao">Rent</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">The Central Hub Complex</h3>
+                <span class="property-card-price property-card-price--locacao">$12,000/mo</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Commercial · 10 Suites</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Central Hub District
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="building" aria-hidden="true"></i> 10 Offices</span>
+                <span class="property-spec"><i data-lucide="users" aria-hidden="true"></i> Massive Lobby</span>
+                <span class="property-spec"><i data-lucide="bath" aria-hidden="true"></i> 4 Baths</span>
+              </div>
+              <a href="imoveis/aluguel/predio-centro.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+</div><!-- end alugar-grid -->
+
+        <div class="no-results-msg" style="display:none;" aria-live="polite">
+          <p>No spots found with those filters. <a href="https://wa.me/559591230754"
+              style="color:var(--color-gold);">Talk to us</a> for off-market options.</p>
+        </div>
+
+        <!-- Management Block -->
+        <div class="admin-block">
+          <div class="admin-grid">
+            <div>
+              <p class="label" style="color:rgba(255,255,255,0.4);margin-bottom:16px;">Why lease with the Urban Nest Squad?
+              </p>
+              <h3
+                style="font-size:clamp(24px,3vw,36px);letter-spacing:-0.04em;color:var(--color-white);margin-bottom:24px;line-height:1.1;">
+                Full-Service Management keeping it smooth</h3>
+              <p style="font-size:15px;color:rgba(255,255,255,0.7);line-height:1.7;">Both renters and owners get top-tier support. Contracts, inspections, billing, and maintenance — we handle it all. Owners get fast payouts, no cap.</p>
+            </div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;">
+              <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--color-gold);flex-shrink:0;"></span>
+                Elite Client Support Team
+              </li>
+              <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--color-gold);flex-shrink:0;"></span>
+                High-Efficiency Collections
+              </li>
+              <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--color-gold);flex-shrink:0;"></span>
+                Legal Shield Included
+              </li>
+              <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--color-gold);flex-shrink:0;"></span>
+                Pro Maintenance Squad
+              </li>
+              <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--color-gold);flex-shrink:0;"></span>
+                Fast Payouts for Owners
+              </li>
+            </ul>
+          </div>
+          <div style="margin-top:36px;padding-top:32px;border-top:1px solid rgba(255,255,255,0.12);">
+            <a href="https://wa.me/559591230754"
+              class="btn btn-white" target="_blank" rel="noopener">
+              <i data-lucide="message-circle" aria-hidden="true" style="width:16px;height:16px;"></i>
+              Talk to a Leasing Pro
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-top container">
+      <div class="footer-cta">
+        <h2 class="footer-cta-heading">Ready to find <em>your next crib?</em></h2>
+        <a href="https://wa.me/559591230754" class="btn btn-white" target="_blank" rel="noopener">Slide into our DMs</a>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <p class="footer-col-label">Headquarters</p>
+          <address>123 Elite Way<br />Downtown District<br />The City, USA</address>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Hit Us Up</p>
+          <a href="tel:+1555URBANNEST" class="footer-contact-item"><i data-lucide="phone"
+              style="width:14px;height:14px;" aria-hidden="true"></i> +1 (555) Urban-Nest</a>
+          <a href="mailto:yo@urbannest.com" class="footer-contact-item"><i data-lucide="mail"
+              style="width:14px;height:14px;" aria-hidden="true"></i> yo@urbannest.com</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Social Vibe</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px;"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter" style="width:16px;height:16px;"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">URBAN NEST</div>
+    <div class="footer-bottom container">
+      <p>© 2026 Urban Nest Real Estate. Licensed & Certified. All rights reserved.</p>
+      <p>EST. 2026 — Modern Realty</p>
+    </div>
+  </footer>
+
+  <script src="js/pexels.js" defer></script>
+  <script src="js/uiverse-animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script src="js/alugar.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+
+</html>

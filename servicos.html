@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What We Do — Urban Nest Real Estate | Services</title>
+  <meta name="description"
+    content="Full-service lease management, elite property listings, and secure brokerage. We handle the heavy lifting for buyers, sellers, and landlords. Urban Nest Real Estate." />
+  <meta property="og:title" content="What We Do — Urban Nest Real Estate" />
+  <meta property="og:description"
+    content="Lease management, elite property sourcing, and secure legal brokerage. Everything you need for your next move." />
+  <meta property="og:image" content="images/services-hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2300E5FF%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/><polyline points=%229 22 9 12 15 12 15 22%22/></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Manrope:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/servicos.css" />
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.min.js" defer></script>
+
+  <style>
+    body {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    body.page-enter {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body data-page="servicos">
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <i data-lucide="home"></i>
+      </div>
+      <span class="logo-text">Urban<span>Nest</span></span>
+    </a>
+    <nav class="nav-pill" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">The Squad</a>
+      <a href="comprar.html" class="nav-link">Buy a Crib</a>
+      <a href="alugar.html" class="nav-link">Rentals</a>
+      <a href="servicos.html" class="nav-link active" aria-current="page">What We Do</a>
+    </nav>
+    <a href="contato.html" class="nav-cta btn btn-primary">Hit Us Up</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-menu" aria-label="Navigation menu">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="about.html" class="mobile-nav-link">The Squad</a>
+    <a href="comprar.html" class="mobile-nav-link">Buy a Crib</a>
+    <a href="alugar.html" class="mobile-nav-link">Rentals</a>
+    <a href="servicos.html" class="mobile-nav-link">What We Do</a>
+    <a href="contato.html" class="mobile-nav-link">Hit Us Up</a>
+    <div class="mobile-nav-footer">Urban Nest Real Estate · Licensed & Certified</div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="servicos-hero" aria-labelledby="servicos-title">
+      <div class="container">
+        <p class="label"
+          style="color:rgba(255,255,255,0.45);margin-bottom:20px;animation:fadeUp 0.5s var(--ease-out-expo) both;">The Hustle</p>
+        <h1 id="servicos-title"><span class="word-reveal">What We Do</span></h1>
+        <p class="servicos-hero-subtitle">Bulletproof solutions for buying, selling, leasing, and elite management of the city's finest pads.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES CONTENT -->
+    <div class="servicos-content">
+
+      <!-- Block 1 — Full-Service Lease Management -->
+      <section class="servico-bloco" aria-labelledby="servico-1">
+        <div class="container">
+          <div class="servico-layout">
+
+            <div class="servico-image reveal-on-scroll">
+              <div class="img-placeholder" data-src="images/servico-administracao.jpg" role="img"
+                aria-label="Full-service lease management">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="servico-text reveal-on-scroll stagger-1">
+              <div class="servico-num" aria-hidden="true">01</div>
+              <h2 class="servico-title" id="servico-1">Full-Service Lease Management</h2>
+              <p class="servico-desc">We handle the noise so you don't have to. Our management squad offers a suite of perks for owners who want their passive income without the headache.</p>
+
+              <ul class="servico-list" aria-label="Benefits of lease management">
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Elite Client Support Squad</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>High-Efficiency Billing Systems</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Ultra-Low Late Payment Rates</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Full Legal Shield Protection</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Pro Maintenance & Renovation Teams</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Premium Social Hype & Marketing</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Rigorous Contract Oversight</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Custom Lease Agreements</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Fast and Reliable Owner Payouts</li>
+              </ul>
+
+              <a href="https://wa.me/559591230754?text=Yo!%20I'm%20interested%20in%20lease%20management%20for%20my%20pad."
+                class="btn btn-primary" target="_blank" rel="noopener" style="align-self:flex-start;">
+                <i data-lucide="message-circle" aria-hidden="true" style="width:16px;height:16px;"></i>
+                Slide into our DMs
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Block 2 — Property Listings & Sourcing -->
+      <section class="servico-bloco" aria-labelledby="servico-2">
+        <div class="container">
+          <div class="servico-layout servico-layout--reversed">
+
+            <div class="servico-image reveal-on-scroll">
+              <div class="img-placeholder" data-src="images/servico-captacao.jpg" role="img"
+                aria-label="Property Listings & Sourcing">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="servico-text reveal-on-scroll stagger-1">
+              <div class="servico-num" aria-hidden="true">02</div>
+              <h2 class="servico-title" id="servico-2">Property Listings & Sourcing</h2>
+              <p class="servico-desc">Selling? We make it look easy. We offer massive reach and professional vibes from the moment we list your spot until the keys change hands.</p>
+
+              <ul class="servico-list" aria-label="Benefits of listing with us">
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Modern Office in the Trendy District</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Elite Facilities for Meetings</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Exclusive High-End Listings & Ads</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Market-Accurate Price Appraisals</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Tours with Licensed Real Estate Icons</li>
+              </ul>
+
+              <a href="https://wa.me/559591230754?text=Yo!%20I%20want%20to%20list%20my%20crib%20for%20sale."
+                class="btn btn-primary" target="_blank" rel="noopener" style="align-self:flex-start;">
+                <i data-lucide="message-circle" aria-hidden="true" style="width:16px;height:16px;"></i>
+                List My Crib
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Block 3 — Elite Brokerage -->
+      <section class="servico-bloco" aria-labelledby="servico-3">
+        <div class="container">
+          <div class="servico-layout">
+
+            <div class="servico-image reveal-on-scroll">
+              <div class="img-placeholder" data-src="images/servico-venda.jpg" role="img"
+                aria-label="Secure Elite Brokerage">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="servico-text reveal-on-scroll stagger-1">
+              <div class="servico-num" aria-hidden="true">03</div>
+              <h2 class="servico-title" id="servico-3">Elite Brokerage</h2>
+              <p class="servico-desc">Using advanced valuation tech, we find the best deals at fair prices. Every Urban Nest listing undergoes a deep legal dive to ensure your property transfer is 100% secure.</p>
+
+              <ul class="servico-list" aria-label="Benefits of buying with us">
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Tech-Driven Market Analysis</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Complete Document Verification</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Legal Expediting Team</li>
+                <li class="servico-list-item"><span class="servico-list-bullet" aria-hidden="true"></span>Guaranteed Property Legitimacy</li>
+              </ul>
+
+              <a href="comprar.html" class="btn btn-primary" style="align-self:flex-start;">
+                Browse Hot Listings
+                <i data-lucide="arrow-right" aria-hidden="true" style="width:16px;height:16px;"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div><!-- end servicos-content -->
+
+    <!-- CTA FINAL -->
+    <section class="servicos-cta" aria-labelledby="servicos-cta-title">
+      <div class="container">
+        <p class="label" style="color:rgba(255,255,255,0.4);margin-bottom:20px;">Let's Link</p>
+        <h2 id="servicos-cta-title" class="reveal-on-scroll">Let the Urban Nest Squad handle your real estate game</h2>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:0;">
+          <a href="https://wa.me/559591230754?text=Yo!%20I'm%20looking%20for%20some%20pro%20real%20estate%20help."
+            class="btn btn-white" target="_blank" rel="noopener">
+            <i data-lucide="message-circle" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Slide into our DMs
+          </a>
+          <a href="contato.html" class="btn btn-secondary">Send a Message</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-top container">
+      <div class="footer-cta">
+        <h2 class="footer-cta-heading">Ready to find <em>your next crib?</em></h2>
+        <a href="https://wa.me/559591230754" class="btn btn-white" target="_blank" rel="noopener">Slide into our DMs</a>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <p class="footer-col-label">Headquarters</p>
+          <address>123 Elite Way<br />Downtown District<br />The City, USA</address>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Hit Us Up</p>
+          <a href="tel:+1555URBANNEST" class="footer-contact-item"><i data-lucide="phone"
+              style="width:14px;height:14px;" aria-hidden="true"></i> +1 (555) Urban-Nest</a>
+          <a href="mailto:yo@urbannest.com" class="footer-contact-item"><i data-lucide="mail"
+              style="width:14px;height:14px;" aria-hidden="true"></i> yo@urbannest.com</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Social Vibe</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px;"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter" style="width:16px;height:16px;"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">URBAN NEST</div>
+    <div class="footer-bottom container">
+      <p>© 2026 Urban Nest Real Estate. Licensed & Certified. All rights reserved.</p>
+      <p>EST. 2026 — Modern Realty</p>
+    </div>
+  </footer>
+
+  <script src="js/pexels.js" defer></script>
+  <script src="js/uiverse-animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+
+</html>

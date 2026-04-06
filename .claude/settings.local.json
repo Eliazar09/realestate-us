@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed -i 's|<title>AF Imóveis — Encontre Seu Próximo Lar em Boa Vista, Roraima</title>|<title>Portfólio — Encontre Seu Próximo Lar em Boa Vista, Roraima</title>|g' index.html)",
+      "Bash(sed -i 's|content=\"AF Imóveis — imobiliária em Boa Vista, Roraima\\\\. Compra, venda e locação de imóveis com segurança e profissionalismo\\\\. CRECI J 827\\\\.\"|content=\"Portfólio — imobiliária em Boa Vista, Roraima. Compra, venda e locação de imóveis com segurança e profissionalismo. CRECI J 827.\"|g' index.html)",
+      "Bash(sed -i 's|content=\"AF Imóveis — Boa Vista, Roraima\"|content=\"Portfólio — Boa Vista, Roraima\"|g' index.html)",
+      "Bash(sed -i 's|content=\"Encontre casas, apartamentos e imóveis em Boa Vista com a AF Imóveis\\\\. CRECI J 827\\\\.\"|content=\"Encontre casas, apartamentos e imóveis em Boa Vista com a Portfólio. CRECI J 827.\"|g' index.html)",
+      "Bash(node -e ':*)"
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+/* =============================================
+   SERVICOS.CSS — Página de serviços
+   ============================================= */
+
+/* === Hero === */
+.servicos-hero {
+  background: var(--color-dark-brown);
+  padding: 200px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.servicos-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.servicos-hero-subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.6);
+  max-width: 540px;
+  animation: fadeUp 0.8s var(--ease-out-expo) 0.4s both;
+}
+
+/* === Blocos de serviço === */
+.servicos-content {
+  background: var(--color-cream);
+}
+
+.servico-bloco {
+  padding: 120px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.servico-bloco:last-child {
+  border-bottom: none;
+}
+
+.servico-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.servico-layout--reversed {
+  direction: rtl;
+}
+
+.servico-layout--reversed > * {
+  direction: ltr;
+}
+
+.servico-image {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 1.1;
+}
+
+.servico-image .img-placeholder {
+  height: 100%;
+  min-height: 400px;
+}
+
+.servico-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.servico-num {
+  font-family: var(--font-display);
+  font-size: 80px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  color: rgba(0,0,0,0.06);
+  line-height: 1;
+  margin-bottom: -16px;
+}
+
+.servico-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-dark-brown);
+  line-height: 1.1;
+}
+
+.servico-desc {
+  font-size: 16px;
+  color: var(--color-muted);
+  line-height: 1.75;
+}
+
+.servico-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.servico-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--color-dark-brown);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.servico-list-bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-gold);
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+/* === CTA block === */
+.servicos-cta {
+  background: var(--color-dark-brown);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.servicos-cta h2 {
+  color: var(--color-white);
+  font-size: clamp(32px, 4vw, 56px);
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* === Responsive === */
+@media (max-width: 809px) {
+  .servicos-hero {
+    padding: 160px 0 60px;
+  }
+
+  .servico-bloco {
+    padding: 80px 0;
+  }
+
+  .servico-layout,
+  .servico-layout--reversed {
+    grid-template-columns: 1fr;
+    direction: ltr;
+    gap: 40px;
+  }
+
+  .servico-num {
+    font-size: 56px;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1199px) {
+  .servico-layout {
+    gap: 48px;
+  }
+}

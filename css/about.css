@@ -1,0 +1,352 @@
+/* =============================================
+   ABOUT.CSS
+   ============================================= */
+
+/* === Hero === */
+.about-hero {
+  position: relative;
+  min-height: 75vh;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 80px;
+  background: var(--color-dark-brown);
+  overflow: hidden;
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+}
+
+.about-hero-bg .img-placeholder {
+  height: 100%;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 160px;
+}
+
+.about-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.about-hero-subtitle {
+  font-size: 18px;
+  color: rgba(255,255,255,0.65);
+  max-width: 560px;
+  line-height: 1.7;
+  animation: fadeUp 0.8s var(--ease-out-expo) 0.4s both;
+}
+
+/* === Agent Section === */
+.agent-section {
+  padding: var(--section-padding-desktop);
+  background: var(--color-cream);
+}
+
+.agent-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.agent-image {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 0.85;
+}
+
+.agent-label {
+  margin-bottom: 16px;
+}
+
+.agent-name {
+  font-size: clamp(36px, 4vw, 56px);
+  margin-bottom: 6px;
+}
+
+.agent-role {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  color: var(--color-gold);
+  font-style: italic;
+  margin-bottom: 28px;
+}
+
+.agent-bio {
+  font-size: 16px;
+  color: var(--color-muted);
+  line-height: 1.75;
+  margin-bottom: 40px;
+}
+
+.agent-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding-top: 32px;
+  border-top: 1px solid var(--color-border);
+}
+
+.agent-stat-num {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: var(--color-dark-brown);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.agent-stat-label {
+  font-size: 12px;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+/* === Values Section === */
+.values-section {
+  padding: var(--section-padding-desktop);
+  background: var(--color-white);
+}
+
+.values-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.values-header .label {
+  margin-bottom: 14px;
+}
+
+.values-header h2 {
+  font-size: clamp(36px, 4vw, 56px);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.value-card {
+  padding: 40px 36px;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  transition: all 0.4s var(--ease-out-expo);
+}
+
+.value-card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(155, 110, 18, 0.08);
+}
+
+.value-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--color-gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: var(--color-gold);
+}
+
+.value-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-dark-brown);
+  margin-bottom: 12px;
+}
+
+.value-desc {
+  font-size: 14px;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* === Timeline === */
+.timeline-section {
+  padding: var(--section-padding-desktop);
+  background: var(--color-cream);
+}
+
+.timeline-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.timeline-header .label {
+  margin-bottom: 14px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-border);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-year {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  color: var(--color-dark-brown);
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-gold);
+  border: 3px solid var(--color-cream);
+  box-shadow: 0 0 0 1px var(--color-gold);
+  flex-shrink: 0;
+}
+
+.timeline-text-right {
+  text-align: left;
+}
+
+.timeline-text-left {
+  text-align: right;
+}
+
+.timeline-event-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-dark-brown);
+  margin-bottom: 6px;
+}
+
+.timeline-event-desc {
+  font-size: 14px;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+/* Left-side items */
+.timeline-item.left .timeline-year {
+  text-align: right;
+}
+
+.timeline-item.right .timeline-year {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.timeline-item.right .timeline-dot {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.timeline-item.right .timeline-text-right {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: right;
+}
+
+/* === Responsive === */
+@media (max-width: 809px) {
+  .agent-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .agent-stats {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    gap: 12px 16px;
+  }
+
+  .timeline-year {
+    font-size: 36px;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .timeline-dot {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: start;
+    margin-top: 8px;
+  }
+
+  .timeline-text-right,
+  .timeline-text-left,
+  .timeline-item.right .timeline-text-right {
+    grid-column: 2;
+    grid-row: 2;
+    text-align: left;
+  }
+
+  .timeline-item.right .timeline-year {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .timeline-item.right .timeline-dot {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1199px) {
+  .agent-layout {
+    gap: 48px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

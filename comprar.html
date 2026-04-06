@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hot Listings — Urban Nest Real Estate | Buy a Crib</title>
+  <meta name="description"
+    content="Browse the hottest listings in the city. Luxury houses, modern apartments, and prime commercial spots. Licensed and secure. Urban Nest Real Estate." />
+  <meta property="og:title" content="Hot Listings — Urban Nest Real Estate" />
+  <meta property="og:description" content="Find your next crib. Elite houses and apartments for sale." />
+  <meta property="og:image" content="images/venda-hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2300E5FF%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/><polyline points=%229 22 9 12 15 12 15 22%22/></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Manrope:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/comprar.css" />
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.min.js" defer></script>
+
+  <style>
+    body {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    body.page-enter {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body data-page="comprar">
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <i data-lucide="home"></i>
+      </div>
+      <span class="logo-text">Urban<span>Nest</span></span>
+    </a>
+    <nav class="nav-pill" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">The Squad</a>
+      <a href="comprar.html" class="nav-link active" aria-current="page">Buy a Crib</a>
+      <a href="alugar.html" class="nav-link">Rentals</a>
+      <a href="servicos.html" class="nav-link">What We Do</a>
+    </nav>
+    <a href="contato.html" class="nav-cta btn btn-primary">Hit Us Up</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-menu" aria-label="Navigation menu">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="about.html" class="mobile-nav-link">The Squad</a>
+    <a href="comprar.html" class="mobile-nav-link">Buy a Crib</a>
+    <a href="alugar.html" class="mobile-nav-link">Rentals</a>
+    <a href="servicos.html" class="mobile-nav-link">What We Do</a>
+    <a href="contato.html" class="mobile-nav-link">Hit Us Up</a>
+    <div class="mobile-nav-footer">Urban Nest Real Estate · Licensed & Certified</div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="comprar-hero" aria-labelledby="comprar-title">
+      <div class="container">
+        <p class="label"
+          style="color:rgba(255,255,255,0.45);margin-bottom:20px;animation:fadeUp 0.5s var(--ease-out-expo) both;">
+          On the Market</p>
+        <h1 id="comprar-title"><span class="word-reveal">Hot Listings</span></h1>
+        <div class="comprar-hero-meta">
+          <p class="comprar-hero-count">Find your dream crib with <strong>pro advice and zero stress</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar" role="search" aria-label="Property search">
+      <div class="filter-bar-inner">
+        <div class="filter-row">
+          <div class="filter-search-wrap">
+            <i data-lucide="search" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <input type="search" id="comprar-search" placeholder="Search by hood or type..."
+              aria-label="Search properties" />
+          </div>
+
+          <select id="filter-type" aria-label="Filter by type" class="filter-select">
+            <option value="">All Types</option>
+            <option value="duplex">Duplex</option>
+            <option value="condominio">Condo</option>
+            <option value="apartamento">Apartment</option>
+            <option value="casa">House</option>
+            <option value="comercial">Commercial</option>
+          </select>
+
+          <select id="filter-price" aria-label="Filter by price" class="filter-select">
+            <option value="">Any Budget</option>
+            <option value="0-500000">Under $500k</option>
+            <option value="500000-1000000">$500k – $1M</option>
+            <option value="1000000+">Luxury ($1M+)</option>
+          </select>
+
+          <button class="filter-clear-btn" aria-label="Clear filters">Clear all</button>
+        </div>
+
+        <div class="filter-chips" role="group" aria-label="Filter by type">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="duplex">Duplex</button>
+          <button class="filter-chip" data-filter="condominio">Condo</button>
+          <button class="filter-chip" data-filter="apartamento">Appartments</button>
+          <button class="filter-chip" data-filter="casa">Houses</button>
+          <button class="filter-chip" data-filter="comercial">Commercial</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- LISTINGS GRID -->
+    <section class="comprar-content" aria-labelledby="comprar-lista">
+      <div class="container">
+        <div class="listings-results-info">
+          <h2 id="comprar-lista" class="sr-only">List of hot cribs</h2>
+          <p class="listings-results-count"><strong>4</strong> spots found</p>
+        </div>
+
+        <div class="comprar-grid" id="comprar-grid">
+          <!-- VENDA 1 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-1" data-type="terreno" data-price="170000"
+            data-name="terrenos north heights" data-bairro="north heights">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/terreno-carana-1.jpg" role="img"
+                aria-label="Twin Lots in North Heights">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge">For Sale</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">Twin Lots — North Heights</h3>
+                <span class="property-card-price">$170,000 (each)</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Corner lots · 4,000 sq ft</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Near Olympic Park
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="maximize" aria-hidden="true"></i> 4,000 sq ft</span>
+                <span class="property-spec"><i data-lucide="layers" aria-hidden="true"></i> 2 lots</span>
+                <span class="property-spec"><i data-lucide="file-check" aria-hidden="true"></i> Ready to build</span>
+              </div>
+              <a href="imoveis/venda/terrenos-carana.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+          <!-- VENDA 3 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-3" data-type="casa" data-price="500000"
+            data-name="forest garden house" data-bairro="forest garden">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/casa-jardim-floresta.jpg" role="img"
+                aria-label="House in Forest Garden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge">For Sale</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">The Forest Garden Estate</h3>
+                <span class="property-card-price">$500,000</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Residential House</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Forest Garden Hood
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="maximize" aria-hidden="true"></i> 2,400 sq ft built</span>
+                <span class="property-spec"><i data-lucide="home" aria-hidden="true"></i> 5,000 sq ft lot</span>
+                <span class="property-spec"><i data-lucide="map-pin" aria-hidden="true"></i> Prime Location</span>
+              </div>
+              <a href="imoveis/venda/jardim-floresta.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+          <!-- VENDA 4 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-4" data-type="condominio" data-price="1600000"
+            data-name="brisa park condo" data-bairro="garden district">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/brisa-park.jpg" role="img"
+                aria-label="Brisa Park Condo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge">For Sale</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">Brisa Park Modern Condo</h3>
+                <span class="property-card-price">$1,600,000</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">High End · 2 Floors</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Near Garden Mall
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="maximize" aria-hidden="true"></i> 1,800 sq ft</span>
+                <span class="property-spec"><i data-lucide="layers" aria-hidden="true"></i> 2 levels</span>
+                <span class="property-spec"><i data-lucide="shield" aria-hidden="true"></i> 24/7 Security</span>
+              </div>
+              <a href="imoveis/venda/brisa-park.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+
+          <!-- VENDA 5 -->
+          <article class="property-card glow-card shine-card reveal-on-scroll stagger-3" data-type="casa" data-price="420000"
+            data-name="sunrise district house" data-bairro="sunrise district">
+            <div class="property-card-image">
+              <div class="img-placeholder" data-src="images/casa-alvorada.jpg" role="img"
+                aria-label="House in Sunrise District">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                  stroke="#555" stroke-width="1">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="property-card-badge">For Sale</span>
+            </div>
+            <div class="property-card-body">
+              <div class="property-card-row">
+                <h3 class="property-card-name">Sunrise District Haven</h3>
+                <span class="property-card-price">$420,000</span>
+              </div>
+              <p class="property-card-type" style="font-size:12px;color:var(--color-muted);margin-bottom:8px;">Residential House</p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <p class="property-card-address">
+                <i data-lucide="map-pin" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Sunrise District
+              </p>
+              <div class="property-card-divider" aria-hidden="true"></div>
+              <div class="property-card-specs">
+                <span class="property-spec"><i data-lucide="bed" aria-hidden="true"></i> 4 Suites</span>
+                <span class="property-spec"><i data-lucide="bath" aria-hidden="true"></i> 1 Guest Bath</span>
+                <span class="property-spec"><i data-lucide="car" aria-hidden="true"></i> Garage + Backyard</span>
+              </div>
+              <a href="imoveis/venda/alvorada-casa.html" class="property-consult-btn">
+                Check it out
+              </a>
+            </div>
+          </article>
+        </div><!-- end comprar-grid -->
+
+        <div class="no-results-msg" style="display:none;" aria-live="polite">
+          <p>No spots found with those filters. Try adjusting your search or <a
+              href="https://wa.me/559591230754" style="color:var(--color-gold);">talk to us</a>.</p>
+        </div>
+
+        <!-- CONTACT CTA -->
+        <div
+          style="margin-top:80px;padding:56px 48px;background:var(--color-white);border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
+          <div>
+            <p class="label" style="margin-bottom:10px;">Didn't find the one?</p>
+            <h3
+              style="font-size:clamp(22px,3vw,32px);letter-spacing:-0.04em;color:var(--color-dark-brown);margin-bottom:8px;">
+              Talk to our Squad</h3>
+            <p style="font-size:15px;color:var(--color-muted);max-width:460px;">We have more off-market listings than what's shown here. Slide into our DMs and tell us what you're looking for — we'll find it.</p>
+          </div>
+          <a href="https://wa.me/559591230754?text=Yo!%20I'm%20looking%20to%20buy%20a%20new%20crib."
+            class="btn btn-primary" target="_blank" rel="noopener" style="flex-shrink:0;">
+            <i data-lucide="message-circle" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Slide into our DMs
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-top container">
+      <div class="footer-cta">
+        <h2 class="footer-cta-heading">Ready to find <em>your next crib?</em></h2>
+        <a href="https://wa.me/559591230754" class="btn btn-white" target="_blank" rel="noopener">Slide into our DMs</a>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <p class="footer-col-label">Headquarters</p>
+          <address>123 Elite Way<br />Downtown District<br />The City, USA</address>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Hit Us Up</p>
+          <a href="tel:+1555URBANNEST" class="footer-contact-item"><i data-lucide="phone"
+              style="width:14px;height:14px;" aria-hidden="true"></i> +1 (555) Urban-Nest</a>
+          <a href="mailto:yo@urbannest.com" class="footer-contact-item"><i data-lucide="mail"
+              style="width:14px;height:14px;" aria-hidden="true"></i> yo@urbannest.com</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Social Vibe</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px;"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter" style="width:16px;height:16px;"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">URBAN NEST</div>
+    <div class="footer-bottom container">
+      <p>© 2026 Urban Nest Real Estate. Licensed & Certified. All rights reserved.</p>
+      <p>EST. 2026 — Modern Realty</p>
+    </div>
+  </footer>
+
+  <script src="js/pexels.js" defer></script>
+  <script src="js/uiverse-animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script src="js/comprar.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+
+</html>

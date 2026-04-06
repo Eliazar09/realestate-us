@@ -1,0 +1,236 @@
+/* =============================================
+   COMPRAR.CSS — Página de imóveis à venda
+   ============================================= */
+
+/* === Hero === */
+.comprar-hero {
+  background: var(--color-dark-brown);
+  padding: 200px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.comprar-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 16px;
+}
+
+.comprar-hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.comprar-hero-count {
+  font-size: 15px;
+  color: rgba(255,255,255,0.5);
+}
+
+.comprar-hero-count strong {
+  color: var(--color-gold);
+}
+
+/* === Filter Bar === */
+.filter-bar {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  padding: 20px var(--container-padding);
+  position: relative; z-index: 10;
+}
+
+.filter-bar-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.filter-search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.filter-search-wrap svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-muted);
+  pointer-events: none;
+}
+
+.filter-search-wrap input {
+  width: 100%;
+  height: 42px;
+  padding: 0 16px 0 40px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 14px;
+  font-family: var(--font-body);
+  color: var(--color-dark-brown);
+  background: var(--color-cream);
+  transition: border-color var(--duration-fast);
+}
+
+.filter-search-wrap input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.filter-select {
+  height: 42px;
+  padding: 0 36px 0 16px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  color: var(--color-dark-brown);
+  background: var(--color-cream);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23736959' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  transition: border-color var(--duration-fast);
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.filter-clear-btn {
+  height: 42px;
+  padding: 0 18px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  color: var(--color-muted);
+  background: none;
+  cursor: pointer;
+  transition: all var(--duration-fast);
+}
+
+.filter-clear-btn:hover {
+  border-color: var(--color-dark-brown);
+  color: var(--color-dark-brown);
+}
+
+.filter-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-chip {
+  padding: 6px 18px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border: 1.5px solid var(--color-border);
+  color: var(--color-muted);
+  background: none;
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out-expo);
+  font-family: var(--font-body);
+}
+
+.filter-chip.active,
+.filter-chip:hover {
+  background: var(--color-dark-brown);
+  border-color: var(--color-dark-brown);
+  color: var(--color-white);
+}
+
+/* === Page Content === */
+.comprar-content {
+  padding: 60px 0 120px;
+  background: var(--color-cream);
+}
+
+.listings-results-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.listings-results-count {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.listings-results-count strong {
+  color: var(--color-dark-brown);
+}
+
+.comprar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.listing-hidden {
+  display: none !important;
+}
+
+.no-results-msg {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--color-muted);
+  grid-column: 1 / -1;
+}
+
+/* Property card consult button */
+.property-consult-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 10px 16px;
+}
+
+/* === Responsive === */
+@media (max-width: 809px) {
+  .comprar-hero {
+    padding: 160px 0 60px;
+  }
+
+  .filter-bar {
+    padding: 16px var(--container-padding-mobile);
+  }
+
+  .filter-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-select {
+    width: 100%;
+  }
+
+  .comprar-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1199px) {
+  .comprar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
